@@ -5,4 +5,4 @@
 ## Star map
 
 ![](https://i.imgur.com/UJzNCwu.jpg)
-[Direct link](https://i.imgur.com/Owy0tns.jpg)
+[Direct link](https://i.imgur.com/UJzNCwu.jpg)
